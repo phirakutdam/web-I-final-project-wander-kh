@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wander KH | Discover Cambodia</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,600;0,700;0,800;1,800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/stylenew.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header id="header">
+        <nav>
+            <a href="index.html" class="logo" onclick="location.reload(); return false;">
+                <i class="fa-solid fa-leaf"></i> Wander KH
+            </a>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" type="button">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="pages/about.html">About</a></li>
+                <li><a href="pages/discover.html">Discover</a></li>
+                <li><a href="pages/destinations.html">Destinations</a></li>
+                <li><a href="pages/planning.html">Trip Planner</a></li>
+                <li><a href="pages/contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section with Slider -->
+        <section id="home" class="hero-section">
+            <div class="slide active" style="background-image: url('https://www.pelago.com/img/products/KH-Cambodia/angkor-wat-sunrise-private-tour/f788a0ce-0b8f-468f-a7be-d23838fe2be9_angkor-wat-sunrise-private-tour.jpg');">
+                <div class="overlay">
+                    <div class="hero-content">
+                        <span class="hero-subtitle">Welcome to the Kingdom of Wonder</span>
+                        <h1>Discover the Ancient Beauty of Cambodia</h1>
+                        <p>Explore majestic temples, breathtaking landscapes, and vibrant culture. Plan your unforgettable journey with Wander KH today.</p>
+                        <div class="btn-group">
+                            <a href="pages/discover.html" class="btn btn-primary">Start Exploring</a>
+                            <a href="#destinations" class="btn btn-secondary">View Destinations</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slide" style="background-image: url('https://cdn.sanity.io/images/nxpteyfv/goguides/d5fd8947f76661bb90b807bfb95bdb1750abe02e-1600x1066.jpg');">
+                <div class="overlay">
+                    <div class="hero-content">
+                        <span class="hero-subtitle">Tropical Paradise</span>
+                        <h1>From Temples to Pristine Islands</h1>
+                        <p>Relax on the white sandy beaches of Koh Rong or dive into crystal clear waters. Experience nature untouched.</p>
+                        <div class="btn-group">
+                            <a href="#destinations" class="btn btn-primary">Find Your Beach</a>
+                            <a href="#contact" class="btn btn-secondary">Contact Us</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slide" style="background-image: url('https://images.travelandleisureasia.com/wp-content/uploads/sites/5/2025/01/28131632/phnom-penh-fi.jpeg?tr=w-1200,q-60');">
+                <div class="overlay">
+                    <div class="hero-content">
+                        <span class="hero-subtitle">Vibrant Culture</span>
+                        <h1>Your Cambodian Adventure Starts Here</h1>
+                        <p>Compare routes, uncover hidden gems, and experience the warm hospitality of the Khmer people.</p>
+                        <div class="btn-group">
+                            <a href="pages/discover.html" class="btn btn-primary">Discover More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slider-controls">
+                <div class="dot active" onclick="goToSlide(0)"></div>
+                <div class="dot" onclick="goToSlide(1)"></div>
+                <div class="dot" onclick="goToSlide(2)"></div>
+            </div>
+        </section>
+
+        <!-- Discover / About Hero Section -->
+        <section id="discover" class="about-hero-section">
+            <!-- New Immersive Background Layer -->
+            <div class="bg-faint-full">
+                <img src="https://kxn3vdktxmez55pl.public.blob.vercel-storage.com/Hero-AngkorWat-Cambodia-GettyImages-865119770-MatthewDigati-14.jpg" alt="Angkor Wat Background">
+            </div>
+
+            <div class="container about-hero-container">
+                <div class="about-hero-content">
+                    <div class="about-badge">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i> Explore the Kingdom of Wonder
+                    </div>
+                    <h2 class="about-title">
+                        FIND YOUR<br>
+                        <span class="italic-white">SOUL IN</span><br>
+                        CAMBODIA
+                    </h2>
+                    <p class="about-desc">
+                        From the majestic spires of Angkor Wat to the hidden white-sand islands of the south. We help you map your perfect journey.
+                    </p>
+                </div>
+                
+                <div class="about-hero-images">
+                    <div class="tilted-frame-wrapper">
+                        <div class="frame-inner-slides">
+                            
+                            <!-- Image 1: Angkor Wat -->
+                            <img src="https://www.characrosstheworld.com/wp-content/uploads/2024/02/IMG_2870-scaled.jpg" alt="Angkor Wat" class="anim-slide">
+                            
+                            <!-- Image 2: National Museum -->
+                            <img src="https://live.staticflickr.com/5532/30552334614_9997486a73_b.jpg" alt="National Museum" class="anim-slide">
+
+                            <!-- Image 3: Royal Palace / Silver Pagoda -->
+                            <img src="https://www.asiakingtravel.com/cuploads/files/royalpalace-att-b.jpg" alt="Royal Palace" class="anim-slide">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Grid -->
+        <section class="features-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Why Visit</span>
+                    <h2>Why Choose Cambodia?</h2>
+                    <p>Experience a perfect blend of ancient history, lush nature, and incredibly welcoming people.</p>
+                </div>
+                
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-vihara"></i></div>
+                        <h3>Ancient Temples</h3>
+                        <p>Home to Angkor Wat, a UNESCO World Heritage site and the largest religious monument in the world.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-leaf"></i></div>
+                        <h3>Beautiful Nature</h3>
+                        <p>From the pristine beaches of Koh Rong to the lush mountains and waterfalls of Mondulkiri.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-masks-theater"></i></div>
+                        <h3>Rich Culture</h3>
+                        <p>Immerse yourself in traditional Apsara dances, vibrant local festivals, and delicious Khmer cuisine.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-face-smile"></i></div>
+                        <h3>Friendly People</h3>
+                        <p>Cambodians are renowned globally for their warm hospitality, genuine smiles, and kind nature.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Top Destinations Preview -->
+        <section id="destinations" class="destinations-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Explore</span>
+                    <h2>Popular Destinations</h2>
+                    <p>Discover the most loved places by our travelers. Find your perfect escape.</p>
+                </div>
+
+                <div class="dest-grid">
+                    <div class="dest-card">
+                        <div class="img-wrapper" style="overflow:hidden;">
+                            <img src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcStMcX-n1_f5xwRpSjzb7ou8s5a693m6jV4-0NBJBrTowjA3Ckz9XR3VXgswxz8vw27Yn9eLanGlKopQaaKH0NuIQc&s=19" alt="Siem Reap" class="dest-img">
+                        </div>
+                        <div class="dest-info">
+                            <h3>Siem Reap</h3>
+                            <p>The gateway to the ruins of Angkor, featuring colonial architecture and vibrant night markets.</p>
+                            <a href="pages/destinations.html" class="dest-link">Explore Siem Reap <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="dest-card">
+                        <div class="img-wrapper" style="overflow:hidden;">
+                            <img src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcTmGtywztj2Qu9Z4piDFn3fZ77ukZENSPb-yZ5Qjml-uvhCsCVmX0Pb3h_eW_FAi3aA0A9O5v33NMZUkZGhvQeVWl9z&s=19" alt="Phnom Penh" class="dest-img">
+                        </div>
+                        <div class="dest-info">
+                            <h3>Phnom Penh</h3>
+                            <p>The bustling capital city, where ancient history meets modern cafes along the Mekong river.</p>
+                            <a href="pages/destinations.html" class="dest-link">Explore Phnom Penh <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="dest-card">
+                        <div class="img-wrapper" style="overflow:hidden;">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsf7ILMU3iU48iLBZL0XNR_ucqjEcU3Lblxw&s" alt="Koh Rong" class="dest-img">
+                        </div>
+                        <div class="dest-info">
+                            <h3>Koh Rong</h3>
+                            <p>A true island paradise boasting bioluminescent plankton, white sands, and crystal-clear waters.</p>
+                            <a href="pages/destinations.html" class="dest-link">Explore Koh Rong <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section id="contact" class="cta-section">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>Ready for an Unforgettable Journey?</h2>
+                    <p>Contact our travel experts today to tailor your perfect Cambodian itinerary. Whether you seek adventure, relaxation, or culture, we have you covered.</p>
+                    <a href="pages/contact.html" class="btn btn-primary" style="background-color: var(--sky-aqua);">Contact Us Now</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <i class="fa-solid fa-leaf"></i> Wander KH
+                </a>
+                <p>Your ultimate guide to exploring the Kingdom of Wonder. We help you discover the hidden gems and famous landmarks of Cambodia.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-widget">
+                <h4 class="footer-title">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="pages/about.html">About</a></li>
+                    <li><a href="pages/discover.html">Discover</a></li>
+                    <li><a href="pages/destinations.html">Destinations</a></li>
+                    <li><a href="pages/planning.html">Trip Planner</a></li>
+                    <li><a href="pages/contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-widget">
+                <h4 class="footer-title">Travel Info</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Visa Information</a></li>
+                    <li><a href="#">Travel Insurance</a></li>
+                    <li><a href="#">Best Time to Visit</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-widget">
+                <h4 class="footer-title">Contact Us</h4>
+                <ul class="contact-info list-none">
+                    <li>
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Phnom Penh, Cambodia</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-phone"></i>
+                        <span>+855 12 345 678</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>hello@wanderkh.com</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Wander KH | Designed with passion for Cambodia.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Sticky Header
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile Menu
+        const mobileBtn = document.getElementById('mobileMenuBtn');
+        const navLinks = document.getElementById('navLinks');
+        mobileBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            const icon = mobileBtn.querySelector('i');
+            if(navLinks.classList.contains('active')){
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-xmark');
+            } else {
+                icon.classList.remove('fa-xmark');
+                icon.classList.add('fa-bars');
+            }
+        });
+
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                mobileBtn.querySelector('i').classList.replace('fa-xmark', 'fa-bars');
+            });
+        });
+
+        // Hero Slider
+        const slides = document.querySelectorAll(".slide");
+        const dots = document.querySelectorAll(".dot");
+        let currentSlide = 0;
+        let slideInterval;
+
+        function showSlide(index) {
+            slides.forEach(slide => slide.classList.remove("active"));
+            dots.forEach(dot => dot.classList.remove("active"));
+            slides[index].classList.add("active");
+            dots[index].classList.add("active");
+            currentSlide = index;
+        }
+
+        function nextSlide() {
+            let nextIndex = (currentSlide + 1) % slides.length;
+            showSlide(nextIndex);
+        }
+
+        function goToSlide(index) {
+            clearInterval(slideInterval);
+            showSlide(index);
+            startSlider();
+        }
+
+        function startSlider() {
+            slideInterval = setInterval(nextSlide, 5000);
+        }
+
+        startSlider();
+    </script>
+</body>
+</html>

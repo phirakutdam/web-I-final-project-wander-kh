@@ -1,4 +1,4 @@
-# Wander KH 🇰🇭
+# Wander KH
 
 Wander KH is an interactive tourism website designed to help local and international visitors discover travel destinations across Cambodia. It provides curated recommendations, historical and cultural insights, and travel inspiration to help users plan their journeys effortlessly.
 

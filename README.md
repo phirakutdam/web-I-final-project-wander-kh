@@ -33,7 +33,7 @@ web-final-proj/
 - HTML5
 - CSS 
 - Javascript
-- 
+  
 ## 📦 How to Run
 - Download or clone the repository.
 - Open the main directory (web-I-final-project-wander-kh) in VSCode.

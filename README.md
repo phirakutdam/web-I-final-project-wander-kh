@@ -18,7 +18,7 @@ This website was developed as a final course project to demonstrate core compete
 
 ## 🛠️ Project Structure & Technologies
 
-### Architecture Layout
+### 🔗 Architecture Layout
 ```text
 web-final-proj/
 ├── assets/                  # Centralized resources
@@ -29,7 +29,7 @@ web-final-proj/
 ├── index.html               # Main homepage entry point
 └── README.md                # Project documentation
 ```
-### 🔗 Technologies used
+### </> Technologies used
 - HTML5
 - CSS 
 - Javascript
